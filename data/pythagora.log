@@ -1,0 +1,342 @@
+2025-10-03T08:29:38.734Z INFO SharedStateManager initialized
+2025-10-03T08:29:38.736Z INFO [Migration] Checking for database migration...
+2025-10-03T08:29:40.161Z INFO [Migration] Old database detected, running migration...
+2025-10-03T08:29:40.163Z INFO [Migration] Creating temporary database with new schema...
+2025-10-03T08:29:43.169Z INFO [Migration] Starting migration from Python SQLAlchemy to TypeScript Prisma...
+2025-10-03T08:29:43.172Z INFO [Migration] Created backup at: d:\pythagora-core\data\database\pythagora.db.backup-1759480183170
+2025-10-03T08:29:43.174Z INFO [Migration] Found 0 projects to migrate
+2025-10-03T08:29:43.175Z INFO [Migration] Migration backup removed after successful completion
+2025-10-03T08:29:43.175Z INFO [Migration] Migration completed successfully
+2025-10-03T08:29:43.179Z ERROR [Migration] Migration failed:
+Error: PrismaClientInitializationError: Prisma Client could not locate the Query Engine for runtime "windows".
+
+This is likely caused by tooling that has not copied "query_engine-windows.dll.node" to the deployment folder.
+Ensure that you ran `prisma generate` and that "query_engine-windows.dll.node" has been copied to "..\..\..\..\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\generated\prisma".
+
+We would appreciate if you could take the time to share some information with us.
+Please help us by answering a few questions: https://pris.ly/engine-not-found-tooling-investigation
+
+The following locations have been searched:
+  c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\generated\prisma
+  c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\node_modules\@prisma\client
+  /home/runner/work/gpt-pilot-vs-code-extension/gpt-pilot-vs-code-extension/src/generated/prisma
+  c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\node_modules\.prisma\client
+  /tmp/prisma-engines
+  c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\prisma
+2025-10-03T08:29:43.180Z ERROR [Migration] Error during migration check/execution:
+Error: PrismaClientInitializationError: Prisma Client could not locate the Query Engine for runtime "windows".
+
+This is likely caused by tooling that has not copied "query_engine-windows.dll.node" to the deployment folder.
+Ensure that you ran `prisma generate` and that "query_engine-windows.dll.node" has been copied to "..\..\..\..\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\generated\prisma".
+
+We would appreciate if you could take the time to share some information with us.
+Please help us by answering a few questions: https://pris.ly/engine-not-found-tooling-investigation
+
+The following locations have been searched:
+  c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\generated\prisma
+  c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\node_modules\@prisma\client
+  /home/runner/work/gpt-pilot-vs-code-extension/gpt-pilot-vs-code-extension/src/generated/prisma
+  c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\node_modules\.prisma\client
+  /tmp/prisma-engines
+  c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\prisma
+2025-10-03T08:29:43.181Z INFO [MainProvider] Creating new MainProvider instance...
+2025-10-03T08:29:43.182Z INFO [c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4] Project root:
+2025-10-03T08:29:43.183Z INFO [c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\prisma\schema.prisma] Schema path:
+2025-10-03T08:29:43.184Z INFO [file:d:\pythagora-core\data\database\pythagora.db] Database URL:
+2025-10-03T08:29:43.186Z INFO [true] Schema exists:
+2025-10-03T08:29:43.186Z INFO Running prisma generate first...
+2025-10-03T08:29:45.689Z INFO [Prisma schema loaded from prisma\schema.prisma
+
+✔ Generated Prisma Client (6.16.2) to .\src\generated\prisma in 227ms
+
+] Prisma generate result:
+2025-10-03T08:29:46.461Z INFO Running prisma db push to sync schema...
+2025-10-03T08:29:48.388Z ERROR Database initialization error:
+Error: Command failed: node "c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\node_modules\prisma\build\index.js" db push --schema="c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\prisma\schema.prisma"
+Error: Use the --accept-data-loss flag to ignore the data loss warnings like prisma db push --accept-data-loss
+
+Stack: Error: Command failed: node "c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\node_modules\prisma\build\index.js" db push --schema="c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\prisma\schema.prisma"
+Error: Use the --accept-data-loss flag to ignore the data loss warnings like prisma db push --accept-data-loss
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at checkExecSyncError (node:child_process:948:11)
+    at execSync (node:child_process:1020:15)
+    at node:electron/js2c/node_init:2:17346
+    at PrismaSession.ensureDatabaseSync (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\core\CustomPrismaSession.js:91:57)
+    at new PrismaSession (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\core\CustomPrismaSession.js:17:18)
+    at PrismaSession.getInstance (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\core\CustomPrismaSession.js:28:38)
+    at new MainProvider (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\providers\MainProvider.js:73:45)
+    at MainProvider.getInstance (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\providers\MainProvider.js:129:37)
+    at activate (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\extension.js:39:37)
+    at _b.n (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:13382)
+    at _b.m (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:13345)
+    at _b.l (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:12801)
+2025-10-03T08:29:48.397Z ERROR Error stdout:
+Error: Prisma schema loaded from prisma\schema.prisma
+Datasource "db": SQLite database "pythagora.db" at "file:d:\pythagora-core\data\database\pythagora.db"
+
+⚠️  There might be data loss when applying the changes:
+
+  • You are about to drop the `alembic_version` table, which is not empty (1 rows).
+
+
+
+2025-10-03T08:29:48.397Z ERROR Error stderr:
+Error: Error: Use the --accept-data-loss flag to ignore the data loss warnings like prisma db push --accept-data-loss
+
+2025-10-03T08:29:48.399Z ERROR Failed to ensure database
+Error: Failed to initialize database: Command failed: node "c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\node_modules\prisma\build\index.js" db push --schema="c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\prisma\schema.prisma"
+Error: Use the --accept-data-loss flag to ignore the data loss warnings like prisma db push --accept-data-loss
+
+stdout: Prisma schema loaded from prisma\schema.prisma
+Datasource "db": SQLite database "pythagora.db" at "file:d:\pythagora-core\data\database\pythagora.db"
+
+⚠️  There might be data loss when applying the changes:
+
+  • You are about to drop the `alembic_version` table, which is not empty (1 rows).
+
+
+
+stderr: Error: Use the --accept-data-loss flag to ignore the data loss warnings like prisma db push --accept-data-loss
+
+Stack: Error: Failed to initialize database: Command failed: node "c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\node_modules\prisma\build\index.js" db push --schema="c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\prisma\schema.prisma"
+Error: Use the --accept-data-loss flag to ignore the data loss warnings like prisma db push --accept-data-loss
+
+stdout: Prisma schema loaded from prisma\schema.prisma
+Datasource "db": SQLite database "pythagora.db" at "file:d:\pythagora-core\data\database\pythagora.db"
+
+⚠️  There might be data loss when applying the changes:
+
+  • You are about to drop the `alembic_version` table, which is not empty (1 rows).
+
+
+
+stderr: Error: Use the --accept-data-loss flag to ignore the data loss warnings like prisma db push --accept-data-loss
+
+    at PrismaSession.ensureDatabaseSync (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\core\CustomPrismaSession.js:102:19)
+    at new PrismaSession (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\core\CustomPrismaSession.js:17:18)
+    at PrismaSession.getInstance (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\core\CustomPrismaSession.js:28:38)
+    at new MainProvider (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\providers\MainProvider.js:73:45)
+    at MainProvider.getInstance (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\providers\MainProvider.js:129:37)
+    at activate (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\extension.js:39:37)
+    at _b.n (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:13382)
+    at _b.m (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:13345)
+    at _b.l (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:12801)
+2025-10-03T08:29:48.402Z INFO Is remote: false
+2025-10-03T08:29:48.403Z INFO Starting Local. Installation path: d:\
+2025-10-03T09:48:29.710Z INFO [[object Object]] MainProvider handleMessage
+2025-10-03T09:48:31.516Z INFO [[object Object]] MainProvider handleMessage
+2025-10-03T09:48:31.517Z INFO [[object Object]] Center panel message:
+2025-10-03T09:48:31.518Z INFO [[object Object]] MainProvider handleMessage
+2025-10-03T09:48:31.519Z INFO [[object Object]] Center panel message:
+2025-10-03T09:48:31.519Z INFO [MainProvider] Center panel ready - processing ready handler
+2025-10-03T09:48:31.519Z INFO [MainProvider] Center panel ready - flushing 0 buffered messages
+2025-10-03T09:48:31.520Z INFO [Message Router] Routing getProjectInfo through unified router
+2025-10-03T09:48:35.833Z INFO MainProvider: Center panel disposed
+2025-10-06T17:06:11.386Z INFO SharedStateManager initialized
+2025-10-06T17:06:11.389Z INFO Is remote: false
+2025-10-06T17:06:11.391Z INFO Starting Local. Installation path: d:\
+2025-10-06T17:06:11.392Z INFO [MainProvider] Creating new MainProvider instance...
+2025-10-06T17:06:11.394Z INFO Installation path exists: d:\
+2025-10-06T17:06:11.395Z INFO Initializing database with URL: file:d:\pythagora-core\data\database\pythagora.db
+2025-10-06T17:06:11.400Z INFO [c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11] Project root:
+2025-10-06T17:06:11.400Z INFO [c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\prisma\schema.prisma] Schema path:
+2025-10-06T17:06:11.401Z INFO [file:d:\pythagora-core\data\database\pythagora.db] Database URL:
+2025-10-06T17:06:11.401Z INFO [true] Schema exists:
+2025-10-06T17:06:11.402Z INFO Running prisma generate first...
+2025-10-06T17:06:20.653Z INFO [Prisma schema loaded from prisma\schema.prisma
+
+✔ Generated Prisma Client (6.16.3) to .\src\generated\prisma in 272ms
+
+] Prisma generate result:
+2025-10-06T17:06:20.653Z INFO Running prisma db push to sync schema...
+2025-10-06T17:06:23.477Z ERROR Database initialization error
+Error: Command failed: node "c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\node_modules\prisma\build\index.js" db push --schema="c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\prisma\schema.prisma"
+Error: Use the --accept-data-loss flag to ignore the data loss warnings like prisma db push --accept-data-loss
+
+Stack: Error: Command failed: node "c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\node_modules\prisma\build\index.js" db push --schema="c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\prisma\schema.prisma"
+Error: Use the --accept-data-loss flag to ignore the data loss warnings like prisma db push --accept-data-loss
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at checkExecSyncError (node:child_process:948:11)
+    at execSync (node:child_process:1020:15)
+    at node:electron/js2c/node_init:2:17346
+    at PrismaSession.ensureDatabaseSync (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\out\core\CustomPrismaSession.js:91:57)
+    at new PrismaSession (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\out\core\CustomPrismaSession.js:17:18)
+    at PrismaSession.getInstance (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\out\core\CustomPrismaSession.js:28:38)
+    at initializeDatabase (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\out\extension.js:38:45)
+    at activate (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\out\extension.js:104:15)
+    at _b.n (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:13382)
+    at _b.m (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:13345)
+    at _b.l (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:12801)
+Extra context: {
+  "stdout": "Prisma schema loaded from prisma\\schema.prisma\nDatasource \"db\": SQLite database \"pythagora.db\" at \"file:d:\\pythagora-core\\data\\database\\pythagora.db\"\n\n⚠️  There might be data loss when applying the changes:\n\n  • You are about to drop the `alembic_version` table, which is not empty (1 rows).\n\n\n",
+  "stderr": "Error: Use the --accept-data-loss flag to ignore the data loss warnings like prisma db push --accept-data-loss\n",
+  "signal": null,
+  "message": "Command failed: node \"c:\\Users\\harsh\\.vscode\\extensions\\pythagoratechnologies.pythagora-vs-code-2.5.11\\node_modules\\prisma\\build\\index.js\" db push --schema=\"c:\\Users\\harsh\\.vscode\\extensions\\pythagoratechnologies.pythagora-vs-code-2.5.11\\prisma\\schema.prisma\"\nError: Use the --accept-data-loss flag to ignore the data loss warnings like prisma db push --accept-data-loss\n"
+}
+2025-10-06T17:06:23.488Z ERROR Failed to ensure database
+Error: Command failed: node "c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\node_modules\prisma\build\index.js" db push --schema="c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\prisma\schema.prisma"
+Error: Use the --accept-data-loss flag to ignore the data loss warnings like prisma db push --accept-data-loss
+
+Stack: Error: Command failed: node "c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\node_modules\prisma\build\index.js" db push --schema="c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\prisma\schema.prisma"
+Error: Use the --accept-data-loss flag to ignore the data loss warnings like prisma db push --accept-data-loss
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at checkExecSyncError (node:child_process:948:11)
+    at execSync (node:child_process:1020:15)
+    at node:electron/js2c/node_init:2:17346
+    at PrismaSession.ensureDatabaseSync (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\out\core\CustomPrismaSession.js:91:57)
+    at new PrismaSession (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\out\core\CustomPrismaSession.js:17:18)
+    at PrismaSession.getInstance (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\out\core\CustomPrismaSession.js:28:38)
+    at initializeDatabase (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\out\extension.js:38:45)
+    at activate (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\out\extension.js:104:15)
+    at _b.n (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:13382)
+    at _b.m (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:13345)
+    at _b.l (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:12801)
+Extra context: {
+  "stdout": "Prisma schema loaded from prisma\\schema.prisma\nDatasource \"db\": SQLite database \"pythagora.db\" at \"file:d:\\pythagora-core\\data\\database\\pythagora.db\"\n\n⚠️  There might be data loss when applying the changes:\n\n  • You are about to drop the `alembic_version` table, which is not empty (1 rows).\n\n\n",
+  "stderr": "Error: Use the --accept-data-loss flag to ignore the data loss warnings like prisma db push --accept-data-loss\n",
+  "signal": null,
+  "message": "Command failed: node \"c:\\Users\\harsh\\.vscode\\extensions\\pythagoratechnologies.pythagora-vs-code-2.5.11\\node_modules\\prisma\\build\\index.js\" db push --schema=\"c:\\Users\\harsh\\.vscode\\extensions\\pythagoratechnologies.pythagora-vs-code-2.5.11\\prisma\\schema.prisma\"\nError: Use the --accept-data-loss flag to ignore the data loss warnings like prisma db push --accept-data-loss\n"
+}
+2025-10-06T17:06:23.489Z INFO Database initialized successfully
+2025-10-06T17:06:23.491Z INFO [Migration] Checking for database migration...
+2025-10-06T17:06:25.508Z INFO [Migration] Old database detected, running migration...
+2025-10-06T17:06:25.510Z INFO [Migration] Creating temporary database with new schema...
+2025-10-06T17:06:30.306Z INFO [Migration] Starting migration from Python SQLAlchemy to TypeScript Prisma...
+2025-10-06T17:06:30.309Z INFO [Migration] Created backup at: d:\pythagora-core\data\database\pythagora.db.backup-1759770390307
+2025-10-06T17:06:30.339Z INFO [Migration] Found 0 projects to migrate
+2025-10-06T17:06:30.341Z INFO [Migration] Migration backup removed after successful completion
+2025-10-06T17:06:30.341Z INFO [Migration] Migration completed successfully
+2025-10-06T17:06:30.345Z INFO [Migration] Backup removed after successful migration
+2025-10-06T17:06:30.346Z INFO [Migration] Migration completed successfully
+2025-10-06T17:09:00.347Z INFO resplitScreen: Setting up editor layout...
+2025-10-06T17:09:00.348Z INFO resplitScreen: Current tab groups: 1
+2025-10-06T17:09:00.352Z INFO resplitScreen: Splitting editor to create 2 groups
+2025-10-06T17:09:00.484Z INFO resplitScreen: Setting up editor layout...
+2025-10-06T17:09:00.485Z INFO resplitScreen: Current tab groups: 2
+2025-10-06T17:09:00.588Z INFO resplitScreen: Setting up editor layout...
+2025-10-06T17:09:00.588Z INFO resplitScreen: Current tab groups: 2
+2025-10-06T17:09:00.611Z INFO resplitScreen: Focused second editor group
+2025-10-06T17:09:00.614Z INFO MainProvider handleMessage {"type":"codeScreenActivated","activeScreen":"code","reason":"file_opened","route":"forwardToLeft","source":"tabsManager"}
+2025-10-06T17:09:00.686Z INFO resplitScreen: Focused second editor group
+2025-10-06T17:09:00.688Z INFO MainProvider handleMessage {"type":"codeScreenActivated","activeScreen":"code","reason":"file_opened","route":"forwardToLeft","source":"tabsManager"}
+2025-10-06T17:09:00.693Z INFO resplitScreen: Focused second editor group
+2025-10-06T17:09:00.695Z INFO MainProvider handleMessage {"type":"codeScreenActivated","activeScreen":"code","reason":"file_opened","route":"forwardToLeft","source":"tabsManager"}
+2025-10-06T17:09:05.717Z INFO MainProvider handleMessage {"command":"centerBarReady","data":{},"source":"center"}
+2025-10-06T17:09:05.718Z INFO Center panel message: {"command":"centerBarReady","data":{},"source":"center"}
+2025-10-06T17:09:05.719Z INFO MainProvider handleMessage {"command":"ready","data":"ready","source":"center"}
+2025-10-06T17:09:05.719Z INFO Center panel message: {"command":"ready","data":"ready","source":"center"}
+2025-10-06T17:09:05.720Z INFO [MainProvider] Center panel ready - processing ready handler
+2025-10-06T17:09:05.720Z INFO [MainProvider] Center panel ready - flushing 0 buffered messages
+2025-10-06T17:09:05.721Z INFO [Message Router] Routing getProjectInfo through unified router
+2025-10-06T17:09:05.745Z INFO MainProvider handleMessage {"command":"centerBarReady","data":{},"source":"center"}
+2025-10-06T17:09:05.745Z INFO Center panel message: {"command":"centerBarReady","data":{},"source":"center"}
+2025-10-06T17:09:05.746Z INFO MainProvider handleMessage {"command":"ready","data":"ready","source":"center"}
+2025-10-06T17:09:05.746Z INFO Center panel message: {"command":"ready","data":"ready","source":"center"}
+2025-10-06T17:09:05.747Z INFO [MainProvider] Center panel ready - processing ready handler
+2025-10-06T17:09:05.747Z INFO [MainProvider] Center panel ready - flushing 0 buffered messages
+2025-10-06T17:09:05.748Z INFO [Message Router] Routing getProjectInfo through unified router
+2025-10-06T17:09:05.766Z INFO MainProvider handleMessage {"command":"centerBarReady","data":{},"source":"center"}
+2025-10-06T17:09:05.767Z INFO Center panel message: {"command":"centerBarReady","data":{},"source":"center"}
+2025-10-06T17:09:05.767Z INFO MainProvider handleMessage {"command":"ready","data":"ready","source":"center"}
+2025-10-06T17:09:05.768Z INFO Center panel message: {"command":"ready","data":"ready","source":"center"}
+2025-10-06T17:09:05.768Z INFO [MainProvider] Center panel ready - processing ready handler
+2025-10-06T17:09:05.768Z INFO [MainProvider] Center panel ready - flushing 0 buffered messages
+2025-10-06T17:09:05.768Z INFO [Message Router] Routing getProjectInfo through unified router
+2025-10-06T17:11:39.312Z INFO Closing entire Pythagora extension...
+2025-10-06T17:11:39.361Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+    at new CR (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:115607)
+    at j4.U (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120217)
+    at Proxy.s.<computed>.n.charCodeAt.s.<computed> (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:117711)
+    at Kb.g (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:41045)
+    at Kb.executeCommand (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:40549)
+    at Object.executeCommand (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:199:103656)
+    at closeEntirePythagoraExtension (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\out\extension.js:380:31)
+    at Object.deactivate (c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\out\extension.js:290:15)
+    at aJ.eb (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:11836)
+    at file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:9986
+    at Array.map (<anonymous>)
+    at aJ.$ (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:9974)
+    at aJ.terminate (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:10217)
+    at RP.terminate (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:914)
+    at bs (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:391:10410)
+    at MessagePortMain.<anonymous> (file:///c:/Users/harsh/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:391:6949)
+    at MessagePortMain.emit (node:events:518:28)
+    at MessagePortMain.emit (node:domain:489:12)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+    at Object.topLevelDomainCallback (node:domain:161:15)
+    at Object.callbackTrampoline (node:internal/async_hooks:128:24)
+Extra context: {
+  "message": "Canceled"
+}
+2025-10-07T08:17:54.726Z INFO SharedStateManager initialized
+2025-10-07T08:17:54.727Z INFO Is remote: false
+2025-10-07T08:17:54.727Z INFO Starting Local. Installation path: d:\
+2025-10-07T08:17:54.728Z INFO [MainProvider] Creating new MainProvider instance...
+2025-10-07T08:17:54.729Z INFO Installation path exists: d:\
+2025-10-07T08:17:54.730Z INFO Initializing database with URL: file:d:\pythagora-core\data\database\pythagora.db
+2025-10-07T08:17:54.733Z INFO [c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11] Project root:
+2025-10-07T08:17:54.733Z INFO [c:\Users\harsh\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.11\prisma\schema.prisma] Schema path:
+2025-10-07T08:17:54.733Z INFO [file:d:\pythagora-core\data\database\pythagora.db] Database URL:
+2025-10-07T08:17:54.734Z INFO [true] Schema exists:
+2025-10-07T08:17:54.734Z INFO Running prisma generate first...
+2025-10-07T08:17:57.431Z INFO [Prisma schema loaded from prisma\schema.prisma
+
+✔ Generated Prisma Client (6.16.3) to .\src\generated\prisma in 308ms
+
+] Prisma generate result:
+2025-10-07T08:17:57.432Z INFO Running prisma db push to sync schema...
+2025-10-07T08:17:59.739Z INFO [Prisma schema loaded from prisma\schema.prisma
+Datasource "db": SQLite database "pythagora.db" at "file:d:\pythagora-core\data\database\pythagora.db"
+
+The database is already in sync with the Prisma schema.
+
+Running generate... (Use --skip-generate to skip the generators)
+[2K[1A[2K[GRunning generate... - Prisma Client
+[2K[1A[2K[G✔ Generated Prisma Client (6.16.3) to .\src\generated\prisma in 186ms
+
+] Prisma db push result:
+2025-10-07T08:17:59.740Z INFO Database initialized successfully
+2025-10-07T08:18:00.464Z INFO [Migration] Checking for database migration...
+2025-10-07T08:18:02.610Z INFO [Migration] No migration needed
+2025-10-07T08:20:31.086Z INFO resplitScreen: Setting up editor layout...
+2025-10-07T08:20:31.087Z INFO resplitScreen: Current tab groups: 1
+2025-10-07T08:20:31.087Z INFO resplitScreen: Splitting editor to create 2 groups
+2025-10-07T08:20:31.226Z INFO resplitScreen: Setting up editor layout...
+2025-10-07T08:20:31.270Z INFO resplitScreen: Current tab groups: 2
+2025-10-07T08:20:31.322Z INFO resplitScreen: Setting up editor layout...
+2025-10-07T08:20:31.322Z INFO resplitScreen: Current tab groups: 2
+2025-10-07T08:20:31.329Z INFO resplitScreen: Focused second editor group
+2025-10-07T08:20:31.333Z INFO MainProvider handleMessage {"type":"codeScreenActivated","activeScreen":"code","reason":"file_opened","route":"forwardToLeft","source":"tabsManager"}
+2025-10-07T08:20:31.361Z INFO resplitScreen: Focused second editor group
+2025-10-07T08:20:31.363Z INFO MainProvider handleMessage {"type":"codeScreenActivated","activeScreen":"code","reason":"file_opened","route":"forwardToLeft","source":"tabsManager"}
+2025-10-07T08:20:31.363Z INFO resplitScreen: Focused second editor group
+2025-10-07T08:20:31.365Z INFO MainProvider handleMessage {"type":"codeScreenActivated","activeScreen":"code","reason":"file_opened","route":"forwardToLeft","source":"tabsManager"}
+2025-10-07T08:20:40.856Z INFO MainProvider handleMessage {"command":"centerBarReady","data":{},"source":"center"}
+2025-10-07T08:20:40.857Z INFO Center panel message: {"command":"centerBarReady","data":{},"source":"center"}
+2025-10-07T08:20:40.858Z INFO MainProvider handleMessage {"command":"ready","data":"ready","source":"center"}
+2025-10-07T08:20:40.859Z INFO Center panel message: {"command":"ready","data":"ready","source":"center"}
+2025-10-07T08:20:40.859Z INFO [MainProvider] Center panel ready - processing ready handler
+2025-10-07T08:20:40.860Z INFO [MainProvider] Center panel ready - flushing 0 buffered messages
+2025-10-07T08:20:40.860Z INFO [Message Router] Routing getProjectInfo through unified router
+2025-10-07T08:20:40.918Z INFO MainProvider handleMessage {"command":"centerBarReady","data":{},"source":"center"}
+2025-10-07T08:20:40.919Z INFO Center panel message: {"command":"centerBarReady","data":{},"source":"center"}
+2025-10-07T08:20:40.919Z INFO MainProvider handleMessage {"command":"ready","data":"ready","source":"center"}
+2025-10-07T08:20:40.920Z INFO Center panel message: {"command":"ready","data":"ready","source":"center"}
+2025-10-07T08:20:40.920Z INFO [MainProvider] Center panel ready - processing ready handler
+2025-10-07T08:20:40.920Z INFO [MainProvider] Center panel ready - flushing 0 buffered messages
+2025-10-07T08:20:40.920Z INFO [Message Router] Routing getProjectInfo through unified router
+2025-10-07T08:20:40.974Z INFO MainProvider handleMessage {"command":"centerBarReady","data":{},"source":"center"}
+2025-10-07T08:20:40.975Z INFO Center panel message: {"command":"centerBarReady","data":{},"source":"center"}
+2025-10-07T08:20:40.976Z INFO MainProvider handleMessage {"command":"ready","data":"ready","source":"center"}
+2025-10-07T08:20:40.976Z INFO Center panel message: {"command":"ready","data":"ready","source":"center"}
+2025-10-07T08:20:40.977Z INFO [MainProvider] Center panel ready - processing ready handler
+2025-10-07T08:20:40.977Z INFO [MainProvider] Center panel ready - flushing 0 buffered messages
+2025-10-07T08:20:40.978Z INFO [Message Router] Routing getProjectInfo through unified router
